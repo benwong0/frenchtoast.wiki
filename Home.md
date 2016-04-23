@@ -2,13 +2,14 @@ The goal of FrenchToast is to create a more flexible and stylish Toast system fo
 
 # Quick Start
 
+```Java
 // This example assumes it'll be used in an Activity. (this == Activity).
 
 // Pixel density
 float scale = getResources().getDisplayMetrics().density;
 
 // Create a new toast with the text "Hello World". Toast will be dismissed in 15 seconds.
-FrenchToast toast = FrenchToast.make(this, "Hello World, 15);
+FrenchToast toast = FrenchToast.make(this, "Hello World", 15);
 
 // Set padding around toast content, in this case, the text "Hello World".
 toast.setPadding(Math.round(scale * 10), Math.round(scale * 5), Math.round(scale * 10), Math.round(scale * 5));
@@ -21,3 +22,4 @@ toast.setTextColor(ContextCompat.getColor(this, R.color.my_toast_text_color));
 
 // Set toast text size.
 toast.setTextSize(15);
+```
